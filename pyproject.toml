@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "bc-elicitor"
+version = "0.1.0"
+description = "A toolkit for extracting high-quality Chain-of-Thought (CoT) training data from expert speech dialogues based on the BC Protocol."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Bo Zou", email = "bo.zou@breadmedia.tech" }
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "typer>=0.9.0",
+    "openai>=1.0.0",
+    "anthropic>=0.18.0",
+    "python-dotenv>=1.0.0",
+    "requests>=2.25.0",
+]
+
+[project.scripts]
+bc-elicitor = "bc_elicitor.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["bc_elicitor"]
