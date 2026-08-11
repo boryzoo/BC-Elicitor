@@ -9,6 +9,15 @@
 
 ---
 
+## 🔬 研究与真实使用
+
+BC-Elicitor 是 **BC Protocol** 的开源工程实现；该方法通过结构化双专家对谈，采集并整理可用于模型后训练的专家推理。
+
+- **论文：** [BC Protocol: Structured Dual-Expert Dialogue for Eliciting High-Quality Chain-of-Thought Post-Training Data](https://arxiv.org/abs/2605.25549)
+- **数据集：** [CQA: Creative Quality Alignment](https://huggingface.co/datasets/BreadStudio/cqa-creative-writing-expert-cot-preview) —— 基于真实专家对谈整理的公开预览；截至 2026 年 8 月 10 日，Hugging Face 显示过去一个月下载量超过 350 次。
+
+---
+
 ## 🌟 核心功能
 
 1. **工业级语音转文字 (STT)**：集成 ModelScope FunASR（搭载 `paraformer-zh`、`fsmn-vad`、`ct-punc` 和 `cam++` 声纹聚类），支持 macOS Apple Silicon（`mps`）硬件加速，并具备自动平稳降级至 `cpu` 运行的保护机制。
