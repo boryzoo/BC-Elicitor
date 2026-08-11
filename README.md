@@ -9,6 +9,15 @@
 
 ---
 
+## 🔬 Research & Real-world Usage
+
+BC-Elicitor is the open-source engineering implementation of the **BC Protocol**, a structured dual-expert methodology for eliciting and organizing expert reasoning into post-training data.
+
+- **Paper:** [BC Protocol: Structured Dual-Expert Dialogue for Eliciting High-Quality Chain-of-Thought Post-Training Data](https://arxiv.org/abs/2605.25549)
+- **Dataset:** [CQA: Creative Quality Alignment](https://huggingface.co/datasets/BreadStudio/cqa-creative-writing-expert-cot-preview) — a public preview built from real expert dialogues; Hugging Face reported 350+ downloads in the past month as of August 10, 2026.
+
+---
+
 ## 🌟 Key Features
 
 1. **Robust Audio Transcription (STT)**: Wraps ModelScope's FunASR (`paraformer-zh`, `fsmn-vad`, `ct-punc`, `cam++` diarization) with native macOS Apple Silicon (`device="mps"`) hardware acceleration and auto-降级 (fallback) support.
